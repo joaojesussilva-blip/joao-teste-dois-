@@ -1,1 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neymar Jr. – Vida e Carreira</title>
+<style>
+  :root {
+    --verde: #009c3b;
+    --amarelo: #ffdf00;
+    --azul: #002776;
+    --texto: #1c1c1c;
+    --fundo: #f4f6f8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--verde), var(--azul));
+    color: #fff;
+    text-align: center;
+    padding: 56px 20px;
+  }
+  header h1 { font-size: 2.6rem; }
+  header p { margin-top: 8px; opacity: .9; }
+  nav {
+    background: var(--azul);
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    padding: 14px 16px;
+    font-weight: 600;
+  }
+  nav a:hover { background: var(--verde); }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+  }
+  h2 {
+    color: var(--azul);
+    border-left: 6px solid var(--amarelo);
+    padding-left: 12px;
+    margin-bottom: 16px;
+  }
+  h3 { color: var(--verde); margin: 16px 0 6px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--fundo);
+    border-top: 4px solid var(--amarelo);
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+  }
+  .card strong { display: block; font-size: 1.8rem; color: var(--azul); }
+  .linha-tempo { border-left: 3px solid var(--verde); padding-left: 18px; }
+  .evento { margin-bottom: 18px; position: relative; }
+  .evento::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    background: var(--amarelo);
+    border: 2px solid var(--verde);
+    border-radius: 50%;
+  }
+  .evento b { color: var(--azul); }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+  th { background: var(--azul); color: #fff; }
+  .aviso { font-size: .85rem; color: #666; margin-top: 12px; }
+  footer {
+    text-align: center;
+    padding: 24px;
+    background: var(--azul);
+    color: #fff;
+    font-size: .9rem;
+  }
+</style>
+</head>
+<body>
 
+<header>
+  <h1>Neymar Jr.</h1>
+  <p>Neymar da Silva Santos Júnior · Mogi das Cruzes (SP), 5 de fevereiro de 1992</p>
+</header>
+
+<nav>
+  <a href="#perfil">Perfil</a>
+  <a href="#diaadia">Dia a dia</a>
+  <a href="#carreira">Carreira</a>
+  <a href="#selecao">Seleção</a>
+  <a href="#titulos">Títulos</a>
+  <a href="#numeros">Números</a>
+</nav>
+
+<main>
+
+  <section id="perfil">
+    <h2>Perfil</h2>
+    <p>
+      Neymar é atacante brasileiro, revelado pelo Santos. Está entre os maiores
+      jogadores da história do futebol do país e é o maior artilheiro da
+      Seleção Brasileira segundo a FIFA.
+    </p>
+    <div class="cards">
+      <div class="card"><strong>10</strong>Camisa</div>
+      <div class="card"><strong>1,75 m</strong>Altura</div>
+      <div class="card"><strong>Atacante</strong>Posição</div>
+      <div class="card"><strong>Santos</strong>Clube atual</div>
+    </div>
+  </section>
+
+  <section id="diaadia">
+    <h2>Dia a dia</h2>
+    <h3>Família</h3>
+    <ul>
+      <li>É pai de Davi Lucca (nascido em 2011) e de Mavie (nascida em 2023).</li>
+      <li>Mantém forte ligação com os pais, Neymar pai e Nadine, e com a irmã Rafaella.</li>
+    </ul>
+    <h3>Rotina de atleta</h3>
+    <ul>
+      <li>Treinos no CT do clube, sessões de fisioterapia e academia.</li>
+      <li>Jogos aos fins de semana e no meio da semana, além de viagens.</li>
+      <li>Trabalho de recuperação física depois das lesões que teve na carreira.</li>
+    </ul>
+    <h3>Fora do campo</h3>
+    <ul>
+      <li>Gosta de videogames, poker, música e de passar tempo com amigos e família.</li>
+      <li>É ativo nas redes sociais, onde compartilha momentos pessoais e publicidade.</li>
+      <li>Mantém o Instituto Projeto Neymar Jr., ação social em Praia Grande (SP).</li>
+    </ul>
+  </section>
+
+  <section id="carreira">
+    <h2>Trajetória nos clubes</h2>
+    <div class="linha-tempo">
+      <div class="evento"><b>2003–2009 · Base</b><br>Começa nas categorias de base do Santos.</div>
+      <div class="evento"><b>2009–2013 · Santos</b><br>Estreia como profissional e vira ídolo. Conquista Paulistão, Copa do Brasil e Libertadores.</div>
+      <div class="evento"><b>2013–2017 · Barcelona</b><br>Forma o trio MSN com Messi e Suárez. Vence a Champions League e La Liga em 2014/15.</div>
+      <div class="evento"><b>2017–2023 · PSG</b><br>Transferência mais cara da história do futebol. Conquista títulos franceses e chega à final da Champions 2019/20.</div>
+      <div class="evento"><b>2023–2025 · Al-Hilal</b><br>Joga na Arábia Saudita e conquista o Campeonato Saudita 2023/24. Teve passagem marcada por lesões.</div>
+      <div class="evento"><b>2025–hoje · Santos</b><br>Volta ao clube do coração, com contrato até 31 de dezembro de 2026.</div>
+    </div>
+    <p class="aviso">Situação contratual pode mudar: confira notícias recentes sobre renovação.</p>
+  </section>
+
+  <section id="selecao">
+    <h2>Seleção Brasileira</h2>
+    <ul>
+      <li>Estreou em 2010.</li>
+      <li>Disputou quatro Copas do Mundo (2014, 2018, 2022 e 2026).</li>
+      <li>Maior artilheiro da Seleção segundo a FIFA, com 80 gols.</li>
+      <li>Marcou em quatro Copas, feito que divide apenas com Pelé.</li>
+      <li>Em 2026, o Brasil foi eliminado nas oitavas de final.</li>
+      <li>Depois do torneio, indicou a despedida da Seleção.</li>
+    </ul>
+  </section>
+
+  <section id="titulos">
+    <h2>Principais títulos</h2>
+    <table>
+      <tr><th>Equipe</th><th>Títulos</th></tr>
+      <tr><td>Santos</td><td>Paulista (2010, 2011, 2012), Copa do Brasil 2010, Libertadores 2011, Recopa 2012</td></tr>
+      <tr><td>Barcelona</td><td>Champions League 2014/15, La Liga, Copa do Rei, Mundial de Clubes 2015</td></tr>
+      <tr><td>PSG</td><td>Ligue 1, Copa da França, Copa da Liga, Supercopa da França</td></tr>
+      <tr><td>Al-Hilal</td><td>Campeonato Saudita 2023/24</td></tr>
+      <tr><td>Seleção</td><td>Copa das Confederações 2013, Ouro Olímpico Rio 2016</td></tr>
+    </table>
+  </section>
+
+  <section id="numeros">
+    <h2>Números da carreira</h2>
+    <div class="cards">
+      <div class="card"><strong>~494</strong>Gols na carreira*</div>
+      <div class="card"><strong>~291</strong>Assistências*</div>
+      <div class="card"><strong>80</strong>Gols pela Seleção</div>
+      <div class="card"><strong>~30</strong>Títulos*</div>
+    </div>
+    <p class="aviso">* Valores aproximados, referentes a maio de 2026. Atualize conforme novos jogos.</p>
+  </section>
+
+</main>
+
+<footer>
+  Página informativa feita por fã · Dados sujeitos a atualização
+</footer>
+
+</body>
+</html>
